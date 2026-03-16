@@ -1,0 +1,6 @@
+n = int(input().strip())
+keys = input().split()
+values = input().split()
+d = dict(zip(keys, values))
+q = input().strip()
+print(d[q] if q in d else "Not found")
